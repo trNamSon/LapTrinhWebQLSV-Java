@@ -1,0 +1,13 @@
+# Java
+target/
+*.class
+
+# React
+node_modules/
+build/
+.env
+
+# Docker & IDE
+.idea/
+.vscode/
+.DS_Store
